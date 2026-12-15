@@ -411,4 +411,8 @@ math.createUnit({
     definition: "1000 psi",
     prefixes: "short",
   },
+      kipft: {
+    definition: "1 kip*ft",
+    prefixes: "short",
+  },
 });
