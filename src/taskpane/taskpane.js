@@ -408,7 +408,7 @@ math.createUnit({
     prefixes: "short",
   },
     ksi: {
-    definition: "0.001*psi",
+    definition: "1000 psi",
     prefixes: "short",
   },
 });
