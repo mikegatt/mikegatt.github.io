@@ -407,4 +407,8 @@ math.createUnit({
     definition: "1 N*m",
     prefixes: "short",
   },
+    ksi: {
+    definition: "0.001*psi",
+    prefixes: "short",
+  },
 });
